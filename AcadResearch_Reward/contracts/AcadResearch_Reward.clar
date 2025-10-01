@@ -321,7 +321,6 @@
         (ok new-citation-id)
     )
 )
-
 ;; Submit peer review
 (define-public (submit-review
     (paper-id uint)
