@@ -202,7 +202,6 @@
         )
     )
 )
-
 ;; Submit a research paper
 (define-public (submit-paper 
     (title (string-ascii 256))
