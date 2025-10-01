@@ -408,7 +408,6 @@
         (ok true)
     )
 )
-
 ;; Distribute review reward
 (define-public (distribute-review-reward (review-id uint))
     (let
