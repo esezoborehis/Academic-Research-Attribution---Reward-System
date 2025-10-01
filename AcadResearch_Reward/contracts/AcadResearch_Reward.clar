@@ -270,7 +270,6 @@
         (ok true)
     )
 )
-
 ;; Cite a paper
 (define-public (cite-paper 
     (citing-paper-id uint)
