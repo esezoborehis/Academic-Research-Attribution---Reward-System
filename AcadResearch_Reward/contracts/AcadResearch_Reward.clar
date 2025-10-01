@@ -463,7 +463,6 @@
         (ok true)
     )
 )
-
 ;; Update reward amounts (owner only)
 (define-public (set-citation-reward (amount uint))
     (begin
