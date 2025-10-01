@@ -55,7 +55,6 @@
         rewarded: bool
     }
 )
-
 ;; Track if a paper has cited another (prevent duplicates)
 (define-map paper-citation-exists
     { citing-paper: uint, cited-paper: uint }
