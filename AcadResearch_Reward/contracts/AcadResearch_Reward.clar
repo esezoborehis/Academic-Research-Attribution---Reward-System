@@ -87,7 +87,6 @@
         joined-at: uint
     }
 )
-
 ;; Paper ownership by author
 (define-map author-papers
     { author: principal, paper-id: uint }
