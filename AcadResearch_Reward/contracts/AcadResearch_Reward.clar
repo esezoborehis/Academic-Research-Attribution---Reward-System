@@ -351,7 +351,6 @@
         (ok new-review-id)
     )
 )
-
 ;; Fund reward pool (anyone can contribute)
 (define-public (fund-reward-pool (amount uint))
     (begin
