@@ -173,7 +173,6 @@
 )
 
 ;; Public functions
-
 ;; Register or update researcher profile
 (define-public (register-researcher (name (string-ascii 128)) (institution (string-ascii 128)))
     (let
