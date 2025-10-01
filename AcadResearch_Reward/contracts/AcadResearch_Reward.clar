@@ -44,7 +44,6 @@
     { paper-id: uint, author: principal }
     { contribution-percentage: uint }
 )
-
 ;; Citations
 (define-map citations
     { citation-id: uint }
